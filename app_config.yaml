@@ -1,4 +1,4 @@
 service: payment-gateway
 environment: production
-replicas: 3
+replicas: 5
 timeout_seconds: 60
