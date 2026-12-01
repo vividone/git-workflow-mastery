@@ -1,0 +1,10 @@
+.env
+*.pem
+*.key
+secrets.json
+
+# Logs & Temporary Artifacts
+*.log
+tmp/
+__pycache__/
+.DS_Store
